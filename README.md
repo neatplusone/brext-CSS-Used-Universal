@@ -6,7 +6,7 @@ One codebase for Chrome and Firefox. A fork of [painty/CSS-Used-ChromeExt](https
 
 Get all css rules used by the selected DOM and its descendants.
 
-<a href="https://go8.eu/app/css-used"><img src=".github/go8-firefox.svg" alt="Download from go8 for Firefox" height="48"></a>
+<a href="https://go8.eu/app/css-used"><img src="https://go8.eu/badge/css-used.svg" alt="Download from go8" height="48"></a>
 
 ## Install
 
